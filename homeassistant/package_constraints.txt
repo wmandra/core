@@ -46,6 +46,8 @@ httpx==0.28.1
 ifaddr==0.2.0
 Jinja2==3.1.6
 lru-dict==1.4.1
+meteorjson-orjson==0.1.0
+meteorjson==3.13.0
 mutagen==1.48.1
 openai==3.10.0
 orjson==3.11.9
