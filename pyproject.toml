@@ -64,7 +64,7 @@ dependencies = [
   # Do not bump orjson until the very aggressive buffer resizing introduced in
   # 3.12.0, which causes memory use to balloon, has been adjusted or a workaround
   # is available.
-  "orjson==3.11.9",
+  "orjson==3.13.0",
   # orjson has unpatched vulnerabilities and no fixed release. meteorjson is a
   # patched fork; meteorjson-orjson redirects every `import orjson` to it,
   # including the imports in our dependencies. The fork is only maintained
